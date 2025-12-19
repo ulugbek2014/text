@@ -1,0 +1,49 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+
+body{
+    font-family: BBH Bartli, sans-serif;
+}
+
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.container{
+    max-width: 1200px;
+    width: 100%;
+    margin: 0;
+}
+
+.header{
+    background-color: black;
+    padding: 30px;
+}
+
+.ul{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.ul a{
+    color: white;
+}
+
+.ah{
+    text-align: center;
+}
+
+.haf{
+    text-align: right;
+}
+
+
+
